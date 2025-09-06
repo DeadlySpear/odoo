@@ -240,6 +240,8 @@ Authorization: Bearer <token>
 ```
 
 ### Send Message (REST API)
+
+
 ```http
 POST /api/chat/messages
 Authorization: Bearer <token>
